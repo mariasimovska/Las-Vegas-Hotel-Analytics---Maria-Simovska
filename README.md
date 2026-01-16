@@ -67,7 +67,7 @@ A linear regression model is trained to predict hotel review scores using numeri
 ## How to Run the Program:
 1.Ensure Python is installed.
 2.Clone the GitHub repository:
-git clone <repository-url>
+git clone https://github.com/mariasimovska/Las-Vegas-Hotel-Analytics---Maria-Simovska.git
 
 3.Navigate to the project folder:
 cd Hotel-Analytics-Project
