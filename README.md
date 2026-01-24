@@ -96,4 +96,4 @@ Users can select menu options by entering a number from 1 to 5.
 
 The final project report summarizing the key findings, visual insights, and model performance is available as a PDF:
 
-📄 **[Hotel Analytics Report](report/Hotel%20Analytics%20Report.pdf)**
+**[Hotel Analytics Report](report/Hotel%20Analytics%20Report.pdf)**
